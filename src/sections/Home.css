@@ -86,35 +86,33 @@
 /* ---------- MOBILE ---------- */
 @media (max-width: 768px) {
   .home {
-    flex-direction: column-reverse;
+    flex-direction: column;
     text-align: center;
-    padding: 40px 6% 30px;
+    padding: 20px 6% 30px; /* REDUCED */
     min-height: auto;
   }
 
+  .home-right img {
+    width: 160px;
+    margin: 10px 0 20px;
+  }
+
   .home-left h1 {
-    font-size: 2rem;
+    font-size: 1.8rem;
   }
 
   .home-left h2 {
-    font-size: 2.2rem;
+    font-size: 2rem;
   }
 
   .icons {
     justify-content: center;
   }
 
-  .home-right img {
-    width: 180px;
-    margin-bottom: 25px;
-  }
-
-  /* reduce animation intensity on mobile */
+  /* soften animation on mobile */
   .home::before,
   .home::after {
-    width: 200px;
-    height: 200px;
-    filter: blur(60px);
-    opacity: 0.6;
+    opacity: 0.35;
+    filter: blur(70px);
   }
 }

@@ -35,7 +35,8 @@
 
 /* Mobile */
 @media (max-width: 768px) {
-  .nav ul {
-    gap: 15px;
+  .nav {
+    position: static;   /* KEY FIX */
+    padding: 12px 6%;
   }
 }
